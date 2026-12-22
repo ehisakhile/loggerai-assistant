@@ -11,7 +11,7 @@
   "workflows": [{ "name": "loggerai-incident-brief", "binding": "BRIEF", "class_name": "BriefWorkflow" }],
   "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
   "vars": {
-    "LOGGERAI_API": "https://loggerapp.ehigiator.com/api/v1",
-    "ALLOWED_ORIGINS": "https://loggerai.uk,https://www.loggerai.uk,https://loggerapp-webapp.vercel.app"
+    "LOGGERAI_API": "https://api.loggerai.dev/api/v1",
+    "ALLOWED_ORIGINS": "https://loggerai.dev,https://www.loggerai.dev,https://loggerai.uk,https://www.loggerai.uk,https://loggerapp-webapp.vercel.app"
   }
 }
